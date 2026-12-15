@@ -2,7 +2,7 @@
   "name": "i18n-ai",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "Extracción automática de textos y sincronización de traducciones multidioma impulsada por IA.",
+  "description": "AI-powered extraction of UI text and synchronization of multi-language translations.",
   "author": {
     "name": "Saray Balbuena"
   }

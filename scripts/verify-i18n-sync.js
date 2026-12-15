@@ -23,7 +23,7 @@ for (const file of files) {
     const json = JSON.parse(fs.readFileSync(path.join(targetDir, file), 'utf8'));
     maps.push({ file, keys: new Set(getKeys(json)) });
   } catch (e) {
-    console.error(`❌ [i18n-ai] JSON inválido en ${targetDir}/${file}: ${e.message}`);
+    console.error(`❌ [i18n-ai] Invalid JSON in ${targetDir}/${file}: ${e.message}`);
     process.exit(2);
   }
 }
@@ -35,12 +35,12 @@ for (const { file, keys } of maps) {
   const missing = [...allKeys].filter(k => !keys.has(k));
   if (missing.length > 0) {
     const more = missing.length > 5 ? '...' : '';
-    console.error(`❌ [i18n-ai] Faltan ${missing.length} claves en ${targetDir}/${file}: ${missing.slice(0, 5).join(', ')}${more}`);
+    console.error(`❌ [i18n-ai] Missing ${missing.length} keys in ${targetDir}/${file}: ${missing.slice(0, 5).join(', ')}${more}`);
     hasErrors = true;
   }
 }
 
 if (hasErrors) {
-  console.error('Ejecuta /i18n-ai:i18n-sync antes de hacer commit.');
+  console.error('Run /i18n-ai:i18n-sync before committing.');
   process.exit(2);
 }

@@ -1,6 +1,6 @@
 {
   "name": "i18n-ai-marketplace",
-  "description": "Marketplace con el plugin i18n-ai para sincronizar traducciones con IA.",
+  "description": "Marketplace for the i18n-ai plugin, which syncs translations with AI.",
   "owner": {
     "name": "Saray Balbuena"
   },
@@ -8,7 +8,7 @@
     {
       "name": "i18n-ai",
       "source": "./",
-      "description": "Extracción automática de textos y sincronización de traducciones multidioma impulsada por IA.",
+      "description": "AI-powered extraction of UI text and synchronization of multi-language translations.",
       "version": "1.0.0"
     }
   ]

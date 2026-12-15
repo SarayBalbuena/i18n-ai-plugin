@@ -1,20 +1,20 @@
 ---
 name: i18n-sync
-description: Sincroniza y traduce automáticamente con IA las claves nuevas o modificadas desde el idioma base hacia el resto de archivos JSON de traducción del proyecto.
-argument-hint: "[idioma-base opcional, por defecto es.json]"
+description: Automatically syncs and AI-translates new or changed keys from the base language file into all other JSON translation files in the project.
+argument-hint: "[optional base language file, defaults to es.json]"
 ---
 
-Sincroniza las traducciones del repositorio actual:
+Sync the translations of the current repository:
 
-1. **Detección automática de estructura**:
-   - Localiza la carpeta de traducciones del proyecto (`messages/`, `locales/`, `public/locales/`, `src/messages/` o `src/i18n/`).
-   - Identifica el archivo base (`$ARGUMENTS` si se indica, o `es.json` / `en.json` según el que tenga más claves o esté configurado en el `CLAUDE.md` del proyecto).
-2. **Traducción diferencial**:
-   - Compara recursivamente todas las claves del archivo base contra cada archivo de idioma destino (ej. `en.json`, `fr.json`, `ca.json`).
-   - Traduce **únicamente** las claves faltantes o cuyo texto origen haya cambiado.
-   - Elimina claves huérfanas que ya no existan en el archivo base.
-3. **Reglas de calidad para UI**:
-   - Traduce con naturalidad adaptada a interfaces de software (botones, mensajes de error, etiquetas), evitando traducciones robóticas literales.
-   - Conserva intactas las variables interpoladas (`{var}`, `{{var}}`, `%s`), etiquetas HTML y pluralizaciones ICU.
-4. **Integridad**: Asegura que todos los archivos JSON queden formateados limpiamente y con exactamente el mismo árbol de claves.
-5. **Verificación**: Al terminar, ejecuta `node ${CLAUDE_PLUGIN_ROOT}/scripts/verify-i18n-sync.js` y confirma que sale sin errores.
+1. **Automatic structure detection**:
+   - Locate the project's translations folder (`messages/`, `locales/`, `public/locales/`, `src/messages/` or `src/i18n/`).
+   - Identify the base file (`$ARGUMENTS` if given, otherwise `es.json` / `en.json`, whichever has more keys or is configured in the project's `CLAUDE.md`).
+2. **Differential translation**:
+   - Recursively compare all keys of the base file against every target language file (e.g. `en.json`, `fr.json`, `ca.json`).
+   - Translate **only** missing keys or keys whose source text has changed.
+   - Remove orphan keys that no longer exist in the base file.
+3. **UI quality rules**:
+   - Translate naturally for software interfaces (buttons, error messages, labels), avoiding robotic literal translations.
+   - Keep interpolated variables (`{var}`, `{{var}}`, `%s`), HTML tags and ICU plurals intact.
+4. **Integrity**: Make sure all JSON files are cleanly formatted and have exactly the same key tree.
+5. **Verification**: When done, run `node "${CLAUDE_PLUGIN_ROOT}/scripts/verify-i18n-sync.js"` and confirm it exits without errors.
