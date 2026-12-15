@@ -10,8 +10,8 @@ Detecta `messages/`, `locales/`, `public/locales/`, `src/messages/`, `src/locale
 ## Instalación
 
 ```
-/plugin marketplace add <owner>/i18n-ai-plugin
-/plugin install i18n-ai
+/plugin marketplace add SarayBalbuena/i18n-ai-plugin
+/plugin install i18n-ai@i18n-ai-marketplace
 ```
 
 o en local: `claude --plugin-dir /ruta/a/i18n-ai-plugin`

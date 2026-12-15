@@ -1,0 +1,14 @@
+{
+  "name": "i18n-ai-marketplace",
+  "owner": {
+    "name": "Saray Balbuena"
+  },
+  "plugins": [
+    {
+      "name": "i18n-ai",
+      "source": "./",
+      "description": "Extracción automática de textos y sincronización de traducciones multidioma impulsada por IA.",
+      "version": "1.0.0"
+    }
+  ]
+}
