@@ -1,0 +1,8 @@
+{
+  "name": "i18n-ai",
+  "version": "1.0.0",
+  "description": "Extracción automática de textos y sincronización de traducciones multidioma impulsada por IA.",
+  "author": {
+    "name": "Saray Balbuena"
+  }
+}
