@@ -1,14 +1,14 @@
 ---
 name: i18n-sync
 description: Automatically syncs and AI-translates new or changed keys from the base language file into all other JSON translation files in the project.
-argument-hint: "[optional base language file, defaults to es.json]"
+argument-hint: "[optional base language file, defaults to en.json]"
 ---
 
 Sync the translations of the current repository:
 
 1. **Automatic structure detection**:
    - Locate the project's translations folder (`messages/`, `locales/`, `public/locales/`, `src/messages/` or `src/i18n/`).
-   - Identify the base file (`$ARGUMENTS` if given, otherwise `es.json` / `en.json`, whichever has more keys or is configured in the project's `CLAUDE.md`).
+   - Identify the base file (`$ARGUMENTS` if given, otherwise `en.json` if it exists, or the file with the most keys, unless the project's `CLAUDE.md` configures another base).
 2. **Differential translation**:
    - Recursively compare all keys of the base file against every target language file (e.g. `en.json`, `fr.json`, `ca.json`).
    - Translate **only** missing keys or keys whose source text has changed.
