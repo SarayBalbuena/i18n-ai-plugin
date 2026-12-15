@@ -1,17 +1,21 @@
 # i18n-ai-plugin
 
-Plugin de Claude Code para sincronizar traducciones multidioma con IA.
+A Claude Code plugin that keeps your multi-language translation files in sync using AI.
 
-- **Skill `/i18n-ai:i18n-sync [idioma-base]`**: traduce solo el diferencial de claves desde el idioma base al resto de JSON.
-- **Hook PreToolUse**: antes de `git commit` verifica que todos los JSON de traducción tengan las mismas claves (bloquea el commit si no).
+- **Skill `/i18n-ai:i18n-sync [base-language]`**: translates only the differing keys from the base language into the other JSON translation files.
+- **PreToolUse hook**: before `git commit`, checks that every translation JSON file has the same keys, and blocks the commit if not.
 
-Detecta `messages/`, `locales/`, `public/locales/`, `src/messages/`, `src/locales/` o `src/i18n/`. Requiere Node.js.
+It detects `messages/`, `locales/`, `public/locales/`, `src/messages/`, `src/locales/` or `src/i18n/`. Requires Node.js.
 
-## Instalación
+## Installation
 
 ```
 /plugin marketplace add SarayBalbuena/i18n-ai-plugin
 /plugin install i18n-ai@i18n-ai-marketplace
 ```
 
-o en local: `claude --plugin-dir /ruta/a/i18n-ai-plugin`
+Or locally: `claude --plugin-dir /path/to/i18n-ai-plugin`
+
+## License
+
+MIT
