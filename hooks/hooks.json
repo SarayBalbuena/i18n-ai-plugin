@@ -7,7 +7,7 @@
           {
             "type": "command",
             "if": "Bash(git commit*)",
-            "command": "node ${CLAUDE_PLUGIN_ROOT}/scripts/verify-i18n-sync.js"
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/verify-i18n-sync.js\""
           }
         ]
       }

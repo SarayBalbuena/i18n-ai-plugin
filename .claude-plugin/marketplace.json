@@ -1,5 +1,6 @@
 {
   "name": "i18n-ai-marketplace",
+  "description": "Marketplace con el plugin i18n-ai para sincronizar traducciones con IA.",
   "owner": {
     "name": "Saray Balbuena"
   },
